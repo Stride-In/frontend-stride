@@ -1,0 +1,90 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #0D2B4E;
+    background: #ffffff;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #ffffff;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    letter-spacing: 0;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .stride-page {
+    @apply min-h-screen bg-white text-stride-text;
+  }
+
+  .stride-container {
+    @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .glass-card {
+    @apply rounded-stride border border-stride-line bg-white/90 shadow-stride;
+  }
+
+  .mentor-portrait {
+    @apply relative grid place-items-end overflow-hidden rounded-stride bg-gradient-to-br from-orange-300 via-orange-400 to-orange-600;
+  }
+
+  .mentor-portrait:before {
+    content: "";
+    @apply absolute inset-x-6 top-6 h-24 rounded-full bg-white/20 blur-2xl;
+  }
+
+  .mentor-portrait:after {
+    content: "";
+    @apply absolute bottom-0 h-3/4 w-3/5 rounded-t-full bg-slate-900/90;
+    clip-path: polygon(28% 0, 72% 0, 100% 100%, 0 100%);
+  }
+
+  .mentor-head {
+    @apply absolute bottom-[34%] z-10 grid h-24 w-20 place-items-center rounded-t-full rounded-b-3xl bg-orange-100 text-stride-ink ring-4 ring-orange-200;
+  }
+
+  .mentor-head:before {
+    content: "";
+    @apply absolute -top-3 h-8 w-24 rounded-t-full bg-slate-900;
+  }
+
+  .mentor-tie {
+    @apply absolute bottom-0 z-20 h-24 w-5 bg-stride-ink;
+    clip-path: polygon(50% 0, 100% 24%, 70% 100%, 30% 100%, 0 24%);
+  }
+
+  .editorial-hero-card {
+    @apply rounded-[28px] border border-stride-line bg-white/80 p-4 shadow-stride;
+  }
+
+  .status-dot {
+    @apply inline-block h-2.5 w-2.5 rounded-full bg-stride-teal;
+  }
+}
