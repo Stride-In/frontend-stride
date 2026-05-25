@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+vite.out.log
+vite.err.log
+http.out.log
+http.err.log
+.env
+server.out.log
+server.err.log
+.agents
+.chrome-check
+.edge-check
